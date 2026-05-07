@@ -13,9 +13,12 @@ nohup.out
 mongodb*
 backend/data/
 backend/mongodb-linux-*
+*.tgz
+*.tar.gz
 
 # Java
 *.jar
+*.jar.original
 *.class
 
 # IDE
