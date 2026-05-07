@@ -1,0 +1,87 @@
+I am building a Student Attendance System using Spring Boot and React.
+
+I want to change my system from subject-based attendance to daily class-based attendance.
+
+New requirements:
+
+- One attendance per student per day (not per subject)
+
+- Teacher marks attendance in bulk for a class
+
+- Status: PRESENT, ABSENT, LATE
+
+Please help me:
+
+- Design a clean DailyAttendance entity
+
+- Create REST APIs for bulk marking, fetching, editing, deleting
+
+- Add proper database constraints
+
+- Fix React frontend to submit attendance in one API call
+
+- Debug why buttons may not work (Axios, state, event handling)
+
+Keep it simple and production-ready.
+
+
+
+Focus on:- Clean architecture- Debugging real issues- Avoid over-engineering
+
+
+
+I am building a Student Attendance Management System using:
+
+Backend: Java 17 + Spring Boot 3 + PostgreSQL
+
+Frontend: React + Vite
+
+Current problem:
+
+- Many frontend buttons are not working
+
+- API calls are inconsistent
+
+- UX is confusing with too many actions
+
+I want to refactor my system with the following requirements:
+
+1. Admin Features:
+
+- Add / delete teachers
+
+- Add / delete students
+
+- Assign subjects to teachers
+
+2. Teacher Features:
+
+- Add / delete students
+
+- Edit and delete attendance records
+
+ / Absent / Late)
+
+- Sends one API request
+
+Please help me:
+
+- Design clean REST APIs
+
+- Fix frontend React structure
+
+- Provide working Axios integration
+
+- Identify why buttons may not work
+
+- Provide clean, production-level code examples
+
+
+
+- Students QR does not works 
+
+
+
+
+
+and analyse the erros if any other errors comes and fix me the code

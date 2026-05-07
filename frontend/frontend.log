@@ -1,0 +1,16 @@
+
+> attendance-frontend@2.0.0 dev
+> vite --port 3000
+
+Re-optimizing dependencies because lockfile has changed
+
+  VITE v5.4.21  ready in 279 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: use --host to expose
+5:31:14 PM [vite] hmr update /src/pages/teacher/SessionScanner.jsx, /src/styles/global.css
+5:31:52 PM [vite] hmr update /src/pages/teacher/SessionScanner.jsx, /src/styles/global.css
+5:34:09 PM [vite] hmr update /src/pages/teacher/SessionScanner.jsx, /src/styles/global.css
+5:39:36 PM [vite] hmr update /src/pages/teacher/SessionScanner.jsx, /src/styles/global.css
+5:46:36 PM [vite] hmr update /src/pages/teacher/SessionScanner.jsx, /src/styles/global.css
+5:52:46 PM [vite] hmr update /src/pages/teacher/SessionScanner.jsx, /src/styles/global.css
