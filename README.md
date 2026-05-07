@@ -164,3 +164,4 @@ Core tables:
 - `graduate_archive` — write-once JSONB snapshot of deleted 4th year students
 
 All tables use UUID primary keys, created via Spring JPA `ddl-auto=update`.
+# College-Attenance-System
